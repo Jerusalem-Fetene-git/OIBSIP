@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tribute to Ada Lovelace | OIBSIP Web Dev Level 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Hero Section (Dark Plum-Slate Background) -->
+    <header class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="eyebrow">Tribute Page · 1815 – 1852</span>
+                <h1>Ada Lovelace</h1>
+                <p class="tagline">
+                    The Enchantress of Numbers who envisioned general-purpose computing a century before modern electronics.
+                </p>
+                <nav class="quick-links" aria-label="Page sections">
+                    <a href="#biography">Biography</a>
+                    <a href="#quote">Notable Quote</a>
+                    <a href="#timeline">Key Achievements</a>
+                </nav>
+            </div>
+
+            <figure class="portrait-frame">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg"
+                    alt="Watercolor portrait of Ada Lovelace (Ada King, Countess of Lovelace), circa 1840"
+                />
+                <figcaption>
+                    Portrait of Ada King, Countess of Lovelace (c. 1840) — Public Domain via Wikimedia Commons.
+                </figcaption>
+            </figure>
+        </div>
+    </header>
+
+    <main>
+        <!-- Biography Section (Warm Cream Background) -->
+        <section id="biography" class="bio-section">
+            <div class="container narrow">
+                <h2>A Mind Ahead of Her Century</h2>
+                <p>
+                    Born Augusta Ada Byron in London in December 1815, Ada Lovelace grew up in a household shaped by tension between poetry and rigor. Her father was the renowned Romantic poet Lord Byron, while her mother, Annabella Milbanke, was a gifted student of mathematics who steered Ada away from poetic temperament and immersed her in logic, geometry, and scientific tutoring. Rather than abandoning imagination, Ada fused both inheritances into what she famously called “poetical science.”
+                </p>
+                <p>
+                    At seventeen, Lovelace met mathematician and inventor Charles Babbage, who had designed mechanical calculating engines far beyond the industrial tools of the Victorian era. While many contemporaries viewed Babbage’s proposed Analytical Engine solely as a faster arithmetic calculator, Ada recognized its broader potential. She saw that numbers inside a machine could represent symbols, musical pitches, letters, or abstract rules—not merely quantities.
+                </p>
+                <p>
+                    In 1843, Lovelace translated an Italian paper by engineer Luigi Menabrea describing the Analytical Engine and appended seven extensive analytical notes of her own—tripling the length of the original memoir. Within “Note G,” she laid out a step-by-step algorithm to compute Bernoulli numbers on the machine, complete with conditional branching and repeating loops, earning her recognition as the author of the world’s first published computer program.
+                </p>
+                <p>
+                    Though Babbage’s machine was never fully constructed during her lifetime and Ada passed away tragically young at age thirty-six, her insights proved prophetic. Modern software engineering, algorithmic thinking, and the distinction between hardware capability and human-written instruction all echo the foundational ideas she articulated nearly two centuries ago.
+                </p>
+            </div>
+        </section>
+
+        <!-- Quote Section (Deep Indigo Background) -->
+        <section id="quote" class="quote-section" aria-label="Notable Quote">
+            <div class="container narrow">
+                <blockquote class="featured-quote">
+                    <p>
+                        “The Analytical Engine weaves algebraic patterns, just as the Jacquard loom weaves flowers and leaves.”
+                    </p>
+                    <footer>
+                        — <cite>Ada Lovelace, Notes on the Analytical Engine (1843)</cite>
+                    </footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Timeline / Key Achievements Section (Soft Mist Blue Background) -->
+        <section id="timeline" class="timeline-section">
+            <div class="container">
+                <h2>Key Milestones &amp; Achievements</h2>
+                <ol class="timeline-list">
+                    <li class="timeline-card">
+                        <span class="year">1815</span>
+                        <h3>Born in London</h3>
+                        <p>
+                            Born on December 10, 1815, receiving an extraordinary private education in mathematics and science arranged by her mother.
+                        </p>
+                    </li>
+                    <li class="timeline-card">
+                        <span class="year">1833</span>
+                        <h3>Partnership with Charles Babbage</h3>
+                        <p>
+                            Met Charles Babbage at age seventeen and began studying the blueprints of his Difference Engine and later the Analytical Engine.
+                        </p>
+                    </li>
+                    <li class="timeline-card">
+                        <span class="year">1840</span>
+                        <h3>Advanced Mathematical Studies</h3>
+                        <p>
+                            Studied higher calculus and logic under Augustus De Morgan, one of the leading British mathematicians of the nineteenth century.
+                        </p>
+                    </li>
+                    <li class="timeline-card">
+                        <span class="year">1843</span>
+                        <h3>Published “Note G” Algorithm</h3>
+                        <p>
+                            Published her annotated translation of Menabrea’s memoir, detailing the first published algorithm for computing Bernoulli numbers.
+                        </p>
+                    </li>
+                    <li class="timeline-card">
+                        <span class="year">1843</span>
+                        <h3>Envisioned Symbolic Computing</h3>
+                        <p>
+                            Proposed that mechanical computers could manipulate symbols, graphics, and music—laying the philosophical groundwork for modern software.
+                        </p>
+                    </li>
+                    <li class="timeline-card">
+                        <span class="year">1980</span>
+                        <h3>Enduring Legacy in Computing</h3>
+                        <p>
+                            The U.S. Department of Defense named the programming language <strong>Ada</strong> in her honor, and Ada Lovelace Day celebrates women in STEM worldwide.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                Tribute Page crafted for <strong>Oasis Infobyte SIP</strong> (Web Development &amp; Designing — Level 2, Task 2).
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

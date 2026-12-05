@@ -1,0 +1,63 @@
+<!-- login page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | OIBSIP Auth System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="login">
+    <main class="auth-wrapper">
+        <section class="auth-card" aria-labelledby="login-heading">
+            <div class="auth-header">
+                <span class="badge">OIBSIP ? Level 2 Task 4</span>
+                <h1 id="login-heading">Welcome Back</h1>
+                <p class="subtitle">Sign in with your username or email to access your protected dashboard.</p>
+            </div>
+
+            <div id="login-alert" class="alert" role="alert" aria-live="polite"></div>
+
+            <form id="login-form" class="auth-form" novalidate>
+                <div class="form-group">
+                    <label for="login-identifier">Username or Email</label>
+                    <input
+                        type="text"
+                        id="login-identifier"
+                        name="identifier"
+                        placeholder="e.g. Jerusalem or jerusalem.swengds@gmail.com"
+                        autocomplete="username"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <div class="password-field">
+                        <input
+                            type="password"
+                            id="login-password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        />
+                        <button type="button" class="toggle-password" data-target="login-password" aria-label="Show password">
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Login</button>
+            </form>
+
+            <p class="auth-footer-link">
+                Don&apos;t have an account? <a href="register.html">Register here</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+</body>
+</html>

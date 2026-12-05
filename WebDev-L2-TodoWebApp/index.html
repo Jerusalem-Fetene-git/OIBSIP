@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — To-Do Web App | OIBSIP Level 2</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="header-content">
+                <span class="badge">OIBSIP · Web Dev Level 2</span>
+                <h1>TaskFlow To-Do Manager</h1>
+                <p class="subtitle">
+                    Organize your daily priorities with pending &amp; completed tracking, inline editing, timestamps, and automatic browser storage.
+                </p>
+            </div>
+        </header>
+
+        <main class="main-container">
+            <!-- Add Task Form -->
+            <section class="composer-card" aria-labelledby="add-task-heading">
+                <h2 id="add-task-heading" class="visually-hidden">Add a new task</h2>
+                <form id="task-form" class="task-form" novalidate>
+                    <div class="input-group">
+                        <label for="task-input" class="visually-hidden">Task description</label>
+                        <input
+                            type="text"
+                            id="task-input"
+                            class="task-input"
+                            placeholder="What do you need to get done today?"
+                            maxlength="160"
+                            autocomplete="off"
+                            required
+                        />
+                        <button type="submit" id="add-task-btn" class="btn btn-primary">
+                            Add Task
+                        </button>
+                    </div>
+                    <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <!-- Task Lists Grid -->
+            <div class="lists-grid">
+                <!-- Pending Tasks Section -->
+                <section class="task-panel" aria-labelledby="pending-heading">
+                    <div class="panel-header">
+                        <h2 id="pending-heading">Pending Tasks</h2>
+                        <span id="pending-count" class="count-pill count-pending">0 pending</span>
+                    </div>
+                    <ul id="pending-list" class="task-list" aria-live="polite"></ul>
+                    <div id="pending-empty" class="empty-state">
+                        <p class="empty-title">All caught up!</p>
+                        <p class="empty-text">You have no pending tasks. Add a task above to get started.</p>
+                    </div>
+                </section>
+
+                <!-- Completed Tasks Section -->
+                <section class="task-panel" aria-labelledby="completed-heading">
+                    <div class="panel-header">
+                        <h2 id="completed-heading">Completed Tasks</h2>
+                        <span id="completed-count" class="count-pill count-completed">0 completed</span>
+                    </div>
+                    <ul id="completed-list" class="task-list" aria-live="polite"></ul>
+                    <div id="completed-empty" class="empty-state">
+                        <p class="empty-title">Nothing completed yet</p>
+                        <p class="empty-text">Mark a pending task as complete to move it into this list.</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Built for Oasis Infobyte SIP · Tasks are automatically saved in your browser via <code>localStorage</code>.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

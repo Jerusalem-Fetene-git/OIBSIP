@@ -1,0 +1,63 @@
+<!-- Protected Dashboard Page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protected Dashboard | OIBSIP Auth System</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Immediate session guard before body renders -->
+    <script>
+        (function () {
+            try {
+                var sessionRaw = localStorage.getItem("oibsip_auth_session_v1");
+                if (!sessionRaw) {
+                    window.location.replace("index.html");
+                    return;
+                }
+                var session = JSON.parse(sessionRaw);
+                if (!session || !session.identifier) {
+                    window.location.replace("index.html");
+                }
+            } catch (e) {
+                window.location.replace("index.html");
+            }
+        })();
+    </script>
+</head>
+<body data-page="dashboard">
+    <main class="dashboard-wrapper">
+        <section class="dashboard-card" aria-labelledby="dashboard-heading">
+            <header class="dashboard-topbar">
+                <div>
+                    <span class="badge">Protected Route ? Authenticated</span>
+                    <h1 id="dashboard-heading">Welcome, <span id="user-identifier">User</span></h1>
+                </div>
+                <button type="button" id="logout-btn" class="btn btn-danger">Logout</button>
+            </header>
+
+            <div class="dashboard-grid">
+                <article class="info-box">
+                    <h2>Session Status</h2>
+                    <p><strong>Signed in as:</strong> <span id="detail-identifier"></span></p>
+                    <p><strong>Login Time:</strong> <span id="detail-login-time"></span></p>
+                    <p><strong>Account Created:</strong> <span id="detail-created-at"></span></p>
+                </article>
+
+                <article class="info-box">
+                    <h2>Security Verification</h2>
+                    <p>
+                        Your password is never stored in plain text. Registration generates a unique cryptographic salt and hashes your password using <strong>SHA-256</strong>.
+                    </p>
+                    <p class="hash-preview">
+                        <strong>Stored Hash Prefix:</strong> <code id="detail-hash-prefix"></code>
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+</body>
+</html>

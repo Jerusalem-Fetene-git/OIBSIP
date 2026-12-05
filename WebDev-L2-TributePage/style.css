@@ -1,0 +1,275 @@
+:root {
+    --bg-hero: #1f192f;
+    --bg-bio: #faf7f2;
+    --bg-quote: #2c2444;
+    --bg-timeline: #eef2f7;
+    --bg-footer: #14111f;
+    --card-bg: #ffffff;
+    --accent: #d97706;
+    --accent-soft: #fde68a;
+    --text-dark: #1e293b;
+    --text-body: #334155;
+    --text-light: #f8fafc;
+    --border-soft: #e2e8f0;
+    --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--text-body);
+    line-height: 1.7;
+    background-color: var(--bg-bio);
+}
+
+.container {
+    width: 100%;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.container.narrow {
+    max-width: 780px;
+}
+
+h1,
+h2,
+h3,
+.featured-quote p {
+    font-family: var(--font-serif);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #161224 0%, var(--bg-hero) 60%, #312550 100%);
+    color: var(--text-light);
+    padding: 4.5rem 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+    margin-bottom: 0.85rem;
+}
+
+.hero-text h1 {
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 700;
+    line-height: 1.12;
+    margin-bottom: 1rem;
+}
+
+.tagline {
+    font-size: 1.15rem;
+    color: rgba(248, 250, 252, 0.88);
+    margin-bottom: 1.75rem;
+    max-width: 540px;
+}
+
+.quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.quick-links a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.55rem 1.05rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.08);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.quick-links a:hover {
+    background: rgba(217, 119, 6, 0.25);
+    border-color: var(--accent-soft);
+}
+
+.portrait-frame {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 18px;
+    padding: 0.9rem;
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.35);
+}
+
+.portrait-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.portrait-frame figcaption {
+    font-size: 0.78rem;
+    color: rgba(248, 250, 252, 0.75);
+    margin-top: 0.7rem;
+    text-align: center;
+    line-height: 1.45;
+}
+
+/* Biography Section */
+.bio-section {
+    background-color: var(--bg-bio);
+    padding: 4.5rem 0;
+}
+
+.bio-section h2,
+.timeline-section h2 {
+    font-size: clamp(1.75rem, 3vw, 2.3rem);
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+}
+
+.bio-section p {
+    font-size: 1.05rem;
+    margin-bottom: 1.35rem;
+}
+
+.bio-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Quote Section */
+.quote-section {
+    background-color: var(--bg-quote);
+    color: var(--text-light);
+    padding: 4rem 0;
+}
+
+.featured-quote {
+    border-left: 4px solid var(--accent);
+    padding-left: 1.75rem;
+}
+
+.featured-quote p {
+    font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.featured-quote footer {
+    font-size: 0.95rem;
+    color: var(--accent-soft);
+}
+
+/* Timeline Section */
+.timeline-section {
+    background-color: var(--bg-timeline);
+    padding: 4.5rem 0;
+}
+
+.timeline-section h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.timeline-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.timeline-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-soft);
+    border-top: 4px solid var(--accent);
+    border-radius: 14px;
+    padding: 1.4rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.year {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #92400e;
+    background-color: #fef3c7;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.65rem;
+}
+
+.timeline-card h3 {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.timeline-card p {
+    font-size: 0.94rem;
+    color: var(--text-body);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--bg-footer);
+    color: rgba(248, 250, 252, 0.76);
+    text-align: center;
+    padding: 1.6rem 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 860px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+    }
+
+    .portrait-frame {
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .timeline-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 580px) {
+    .hero-section,
+    .bio-section,
+    .timeline-section {
+        padding: 3.25rem 0;
+    }
+
+    .timeline-list {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-quote {
+        padding-left: 1.15rem;
+    }
+}
